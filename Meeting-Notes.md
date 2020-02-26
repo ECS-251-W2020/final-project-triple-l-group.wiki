@@ -13,4 +13,4 @@
 - Preliminary client GUI(Graphical User Interface) model
 - DNS assigned clients into different sub-network
 - Client initialization and synchronization with other peers in the same sub-network: sharing same ledger
-======================================================================
+=====================================================================
