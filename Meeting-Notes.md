@@ -5,7 +5,7 @@
 - Proof of Work Mechanism
 - Network Communication: TCP/IP Connection 
 
-=========================================================================
+========================================================================
 2/26/2020
 - Finish reading the Algorand white paper, understanding their mechanism of reducing mining. (Pure PoS)
 - Build basic Domain Name System (DNS)
@@ -13,4 +13,4 @@
 - Preliminary client GUI(Graphical User Interface) model
 - DNS assigned clients into different sub-network
 - Client initialization and synchronization with other peers in the same sub-network: sharing same ledger
-=========================================================================
+======================================================================
